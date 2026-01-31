@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oak Woods – Phaser Demo</title>
+    <style>
+      html, body { height: 100%; margin: 0; background: #0d0f16; }
+      #app { height: 100%; display: grid; place-items: center; }
+      .hud {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        padding: 8px 10px;
+        border-radius: 10px;
+        background: rgba(0,0,0,0.35);
+        color: #e9f2ff;
+        font: 12px/1.2 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        z-index: 10;
+        user-select: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hud" data-testid="hud">
+      Oak Woods (Phaser) — WASD/Arrows move, Space jump
+      <div data-testid="ready" style="opacity: 0; height: 0; overflow: hidden">ready</div>
+    </div>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
+
