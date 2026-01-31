@@ -1,0 +1,154 @@
+{
+  "pack": "oak_woods",
+  "generatedAt": "2026-01-31T13:47:25+00:00",
+  "publicDir": "public",
+  "root": "public/assets/oak_woods",
+  "images": [
+    {
+      "key": "oak_woods.background.background_layer_1",
+      "path": "assets/oak_woods/background/background_layer_1.png",
+      "width": 320,
+      "height": 180,
+      "kind": "background"
+    },
+    {
+      "key": "oak_woods.background.background_layer_2",
+      "path": "assets/oak_woods/background/background_layer_2.png",
+      "width": 320,
+      "height": 180,
+      "kind": "background"
+    },
+    {
+      "key": "oak_woods.background.background_layer_3",
+      "path": "assets/oak_woods/background/background_layer_3.png",
+      "width": 320,
+      "height": 180,
+      "kind": "background"
+    },
+    {
+      "key": "oak_woods.decorations.fence_1",
+      "path": "assets/oak_woods/decorations/fence_1.png",
+      "width": 73,
+      "height": 19,
+      "kind": "decoration"
+    },
+    {
+      "key": "oak_woods.decorations.fence_2",
+      "path": "assets/oak_woods/decorations/fence_2.png",
+      "width": 72,
+      "height": 19,
+      "kind": "decoration"
+    },
+    {
+      "key": "oak_woods.decorations.grass_1",
+      "path": "assets/oak_woods/decorations/grass_1.png",
+      "width": 8,
+      "height": 3,
+      "kind": "decoration"
+    },
+    {
+      "key": "oak_woods.decorations.grass_2",
+      "path": "assets/oak_woods/decorations/grass_2.png",
+      "width": 10,
+      "height": 5,
+      "kind": "decoration"
+    },
+    {
+      "key": "oak_woods.decorations.grass_3",
+      "path": "assets/oak_woods/decorations/grass_3.png",
+      "width": 9,
+      "height": 4,
+      "kind": "decoration"
+    },
+    {
+      "key": "oak_woods.decorations.lamp",
+      "path": "assets/oak_woods/decorations/lamp.png",
+      "width": 23,
+      "height": 57,
+      "kind": "decoration"
+    },
+    {
+      "key": "oak_woods.decorations.rock_1",
+      "path": "assets/oak_woods/decorations/rock_1.png",
+      "width": 20,
+      "height": 11,
+      "kind": "decoration"
+    },
+    {
+      "key": "oak_woods.decorations.rock_2",
+      "path": "assets/oak_woods/decorations/rock_2.png",
+      "width": 27,
+      "height": 12,
+      "kind": "decoration"
+    },
+    {
+      "key": "oak_woods.decorations.rock_3",
+      "path": "assets/oak_woods/decorations/rock_3.png",
+      "width": 45,
+      "height": 18,
+      "kind": "decoration"
+    },
+    {
+      "key": "oak_woods.decorations.shop",
+      "path": "assets/oak_woods/decorations/shop.png",
+      "width": 118,
+      "height": 98,
+      "kind": "decoration"
+    },
+    {
+      "key": "oak_woods.decorations.sign",
+      "path": "assets/oak_woods/decorations/sign.png",
+      "width": 22,
+      "height": 31,
+      "kind": "decoration"
+    }
+  ],
+  "spritesheets": [
+    {
+      "key": "oak_woods.character.char_blue",
+      "path": "assets/oak_woods/character/char_blue.png",
+      "width": 448,
+      "height": 392,
+      "frameWidth": 56,
+      "frameHeight": 56,
+      "columns": 8,
+      "rows": 7,
+      "frames": 56,
+      "kind": "spritesheet"
+    },
+    {
+      "key": "oak_woods.decorations.shop_anim",
+      "path": "assets/oak_woods/decorations/shop_anim.png",
+      "width": 708,
+      "height": 128,
+      "frameWidth": 118,
+      "frameHeight": 128,
+      "columns": 6,
+      "rows": 1,
+      "frames": 6,
+      "kind": "spritesheet"
+    }
+  ],
+  "tilesets": [
+    {
+      "key": "oak_woods.oak_woods_tileset",
+      "path": "assets/oak_woods/oak_woods_tileset.png",
+      "width": 504,
+      "height": 360,
+      "tileWidth": 24,
+      "tileHeight": 24,
+      "columns": 21,
+      "rows": 15
+    }
+  ],
+  "phaserExample": {
+    "preload": [
+      "// images",
+      "assets.images.forEach(a => this.load.image(a.key, a.path));",
+      "// spritesheets",
+      "assets.spritesheets.forEach(s => this.load.spritesheet(s.key, s.path, { frameWidth: s.frameWidth, frameHeight: s.frameHeight }));",
+      "// tilesets",
+      "assets.tilesets.forEach(t => this.load.image(t.key, t.path));"
+    ]
+  }
+}

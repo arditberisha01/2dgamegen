@@ -1,0 +1,14 @@
+{
+  "name": "game-dev-super-agents-boilerplate",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  },
+  "scripts": {
+    "test:web": "playwright test",
+    "test:web:ui": "playwright test --ui",
+    "pw:install": "playwright install --with-deps"
+  }
+}
+

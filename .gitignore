@@ -1,0 +1,20 @@
+.DS_Store
+.idea/
+.vscode/
+
+# Godot
+.godot/
+.import/
+*.translation
+*.tmp
+
+# Node/Playwright
+node_modules/
+playwright-report/
+test-results/
+.env
+
+# Builds
+dist/
+build/
+exports/
